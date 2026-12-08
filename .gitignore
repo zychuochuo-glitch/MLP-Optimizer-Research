@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local datasets and experiment outputs
+/data/
+/results/**/*
+!/results/*/
+!/results/*/.gitkeep
+
+/results/.run.lock
